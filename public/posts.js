@@ -1,5 +1,5 @@
 [
-  "/berita/20-rumus-excel-paling-penting-yang-wajib-dikuasai-biar-kerja-lebih-cepat.html",
+  "/berita/rumus-excel-paling-penting-yang-wajib-dikuasai-biar-kerja-lebih-cepat.html",
   "/berita/cara-bikin-video-pakai-claude-dari-nol-sampai-render-otomatis-tanpa-edit-manual.html",
   "/berita/cara-belajar-claude-dalam-1-jam-dari-nol-sampai-punya-karyawan-ai-untuk-bisnis-kamu.html",
   "/berita/mixer-soundcard-vs-audio-interface-untuk-live-tiktok-mana-yang-suaranya-paling-jernih-dan-enak-didengar.html",
