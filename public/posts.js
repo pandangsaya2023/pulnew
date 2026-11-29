@@ -1,4 +1,5 @@
 [
+  "/berita/15-gift-tiktok-termahal-di-dunia-2026-nomor-1-bikin-dompet-menangis.html",
   "/berita/20-rumus-excel-paling-penting-yang-wajib-dikuasai-biar-kerja-lebih-cepat.html",
   "/berita/cara-bikin-video-pakai-claude-dari-nol-sampai-render-otomatis-tanpa-edit-manual.html",
   "/berita/cara-belajar-claude-dalam-1-jam-dari-nol-sampai-punya-karyawan-ai-untuk-bisnis-kamu.html",
