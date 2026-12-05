@@ -1,4 +1,5 @@
 [
+  "/berita/soundcard-untuk-live-karaoke-dan-rekaman-panduan-lengkap-dari-nol-sampai-bunyi.html",
   "/berita/15-gift-tiktok-termahal-di-dunia-2026-nomor-1-bikin-dompet-menangis.html",
   "/berita/20-rumus-excel-paling-penting-yang-wajib-dikuasai-biar-kerja-lebih-cepat.html",
   "/berita/cara-bikin-video-pakai-claude-dari-nol-sampai-render-otomatis-tanpa-edit-manual.html",
